@@ -1,0 +1,15 @@
+digraph "Blockchain Farmer Loan" {
+	rankdir=LR
+	F [label=Farmer]
+	B [label="Blockchain Ledger"]
+	L [label="Lender (Bank)"]
+	G [label=Government]
+	SC [label="Smart Contract"]
+	DID [label="Digital Identity Verification"]
+	F -> DID [label="Provides Data"]
+	DID -> B [label="Stores Immutable Data"]
+	B -> SC [label="Triggers Loan Process"]
+	SC -> L [label="Loan Approval"]
+	L -> F [label="Disburses Funds"]
+	G -> B [label="Regulatory Oversight"]
+}
